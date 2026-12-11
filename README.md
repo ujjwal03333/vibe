@@ -28,6 +28,8 @@ pnpm test                # 21 tests, no network or keys needed
 pnpm lint && pnpm build
 ```
 
+`pnpm build` needs `DATABASE_URL` set because the Neon client is created at import time; CI uses a placeholder URL for that.
+
 ## Known limits
 
 - The rate limiter is in memory, so each serverless instance keeps its own counts. Use Redis (e.g. Upstash) for a real deployment.

@@ -15,7 +15,7 @@ import {
   SidebarRail,
 } from "@/components/ui/sidebar";
 import { HugeiconsIcon } from "@hugeicons/react";
-import { Home09Icon, Settings02Icon, Asterisk02Icon, UserIcon } from "@hugeicons/core-free-icons";
+import { Home09Icon, Settings02Icon, Asterisk02Icon, UserIcon, BubbleChatIcon } from "@hugeicons/core-free-icons";
 
 interface AppSidebarProps {
   user: {
@@ -27,6 +27,7 @@ interface AppSidebarProps {
 
 const navigation = [
   { name: "Dashboard", href: "/dashboard", icon: Home09Icon },
+  { name: "Chat", href: "/chat", icon: BubbleChatIcon },
   { name: "Settings", href: "/settings", icon: Settings02Icon },
 ];
 
